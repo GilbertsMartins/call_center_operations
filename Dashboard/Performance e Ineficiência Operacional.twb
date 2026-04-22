@@ -1,0 +1,2401 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook locale='en_US' original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <Extensions />
+    <_.fcp.IndividualControlFormatting.true...IndividualControlFormatting />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <_.fcp.VizExtensions.true...VizExtensions />
+    <_.fcp.VizExtensionsDupEncodingUUID.true...VizExtensionsDupEncodingUUID />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location id='PerformanceeIneficinciaOperacional' path='/workbooks' revision='1.4' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='telecom_report' inline='true' name='federated.1ky9z0a016w493141yzl60a1p63i' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='telecom_report' name='textscan.01mpsuy1km97uo16re90q02lvoow'>
+            <connection class='textscan' directory='C:/Users/Gil &amp; Will/Tripleten/T 10/Projetos/Projeto Final' filename='telecom_report.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.01mpsuy1km97uo16re90q02lvoow' name='telecom_report.csv' table='[telecom_report#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+            <column datatype='real' name='operator_id' ordinal='0' />
+            <column datatype='integer' name='calls_count' ordinal='1' />
+            <column datatype='real' name='missed_call_%' ordinal='2' />
+            <column datatype='real' name='incoming_calls' ordinal='3' />
+            <column datatype='real' name='outgoing_calls' ordinal='4' />
+            <column datatype='real' name='avg_waiting_time' ordinal='5' />
+            <column datatype='string' name='status' ordinal='6' />
+            <column datatype='string' name='tariff_plan' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>operator_id</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[operator_id]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>operator_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>calls_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[calls_count]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>calls_count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>missed_call_%</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[missed_call_%]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>missed_call_%</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>incoming_calls</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[incoming_calls]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>incoming_calls</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>outgoing_calls</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[outgoing_calls]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>outgoing_calls</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_waiting_time</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_waiting_time]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>avg_waiting_time</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[status]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>status</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LPT_RPT' />
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tariff_plan</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[tariff_plan]</local-name>
+            <parent-name>[telecom_report.csv]</parent-name>
+            <remote-alias>tariff_plan</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LPT_RPT' />
+            <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Alerta ineficiência' datatype='string' name='[Calculation_1619638216749056]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [status] = &quot;Eficiente&quot; THEN &quot;Verde&quot; ELSE &quot;Vermelho&quot; END' />
+      </column>
+      <column caption='AVG_missed_calls' datatype='real' name='[Calculation_1619638217023489]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='AVG([missed_call_%] / 100)' />
+      </column>
+      <column caption='TME ' datatype='real' name='[Calculation_1619638223093763]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='avg([avg_waiting_time])' />
+      </column>
+      <column caption='Operadores Ineficientes' datatype='integer' name='[Calculation_1619638224687109]' role='measure' type='ordinal'>
+        <calculation class='tableau' formula='COUNTD(IF [status] != &quot;Eficiente&quot; THEN [operator_id] END)' />
+      </column>
+      <column caption='Em Branco' datatype='string' name='[Calculation_1619638243393542]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='&quot;&quot;' />
+      </column>
+      <column caption='Taxa de Perda (%)' datatype='real' name='[Calculation_1619638251700231]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[missed_call_%] / 100' />
+      </column>
+      <column caption='Grupo de Proatividade' datatype='string' name='[Calculation_1619638259044360]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [outgoing_calls] &gt; { FIXED : MEDIAN([outgoing_calls]) } &#13;&#10;THEN &quot;Alta Proatividade&quot; &#13;&#10;ELSE &quot;Baixa Proatividade&quot; &#13;&#10;END' />
+      </column>
+      <column caption='Contagem' datatype='integer' name='[Calculation_1619638279360522]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='COUNT([status])' />
+      </column>
+      <column caption='telecom_report.csv' datatype='table' name='[__tableau_internal_object_id__].[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]' role='measure' type='quantitative' />
+      <column caption='Avg Waiting Time' datatype='real' default-format='n0.00;-0.00' name='[avg_waiting_time]' role='measure' type='quantitative' />
+      <column caption='Calls Count' datatype='integer' name='[calls_count]' role='measure' type='quantitative' />
+      <column caption='Incoming Calls' datatype='real' name='[incoming_calls]' role='measure' type='quantitative' />
+      <column caption='Missed Call %' datatype='real' name='[missed_call_%]' role='measure' type='quantitative' />
+      <column caption='Operator Id' datatype='integer' datatype-customized='true' name='[operator_id]' role='dimension' type='ordinal' />
+      <column caption='Outgoing Calls' datatype='real' name='[outgoing_calls]' role='measure' type='quantitative' />
+      <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+      <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+      <column-instance column='[missed_call_%]' derivation='Avg' name='[avg:missed_call_%:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[missed_call_%]' derivation='Median' name='[med:missed_call_%:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1619638259044360]' derivation='None' name='[none:Calculation_1619638259044360:nk]' pivot='key' type='nominal' />
+      <column-instance column='[missed_call_%]' derivation='None' name='[none:missed_call_%:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+      <column-instance column='[incoming_calls]' derivation='Sum' name='[sum:incoming_calls:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[missed_call_%]' derivation='Sum' name='[sum:missed_call_%:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Temp/TableauTemp/#TableauTemp_1if6hv714oq3ax193u8hf15ql744.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='04/08/2026 08:04:32 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>operator_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[operator_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>operator_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>806</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>calls_count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[calls_count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>calls_count</remote-alias>
+              <ordinal>1</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>513</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>missed_call_%</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[missed_call_%]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>missed_call_%</remote-alias>
+              <ordinal>2</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>649</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>incoming_calls</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[incoming_calls]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>incoming_calls</remote-alias>
+              <ordinal>3</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>234</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>outgoing_calls</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[outgoing_calls]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>outgoing_calls</remote-alias>
+              <ordinal>4</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>462</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_waiting_time</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_waiting_time]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_waiting_time</remote-alias>
+              <ordinal>5</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>476</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>status</remote-alias>
+              <ordinal>6</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LPT_RPT' />
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tariff_plan</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[tariff_plan]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tariff_plan</remote-alias>
+              <ordinal>7</ordinal>
+              <family>telecom_report.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LPT_RPT' />
+              <object-id>[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:tariff_plan:nk]' type='palette'>
+            <map to='#57a337'>
+              <bucket>&quot;A&quot;</bucket>
+            </map>
+            <map to='#77b9f2'>
+              <bucket>&quot;B&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;C&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[sum:incoming_calls:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[avg:missed_call_\%:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[med:missed_call_\%:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[none:missed_call_\%:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[sum:missed_call_\%:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Calculation_1619638259044360:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Alta Proatividade&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Baixa Proatividade&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;PT&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='operator_id' />
+        <field-sort-custom-order field='calls_count' />
+        <field-sort-custom-order field='missed_call_%' />
+        <field-sort-custom-order field='Calculation_1619638217023489' />
+        <field-sort-custom-order field='incoming_calls' />
+        <field-sort-custom-order field='outgoing_calls' />
+        <field-sort-custom-order field='avg_waiting_time' />
+        <field-sort-custom-order field='Calculation_1619638223093763' />
+        <field-sort-custom-order field='status' />
+        <field-sort-custom-order field='Calculation_1619638224687109' />
+        <field-sort-custom-order field='Calculation_1619638216749056' />
+        <field-sort-custom-order field='tariff_plan' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Multiple Values' />
+      </field-sort-info>
+      <object-graph>
+        <objects>
+          <object caption='telecom_report.csv' id='telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C'>
+            <properties context=''>
+              <relation connection='textscan.01mpsuy1km97uo16re90q02lvoow' name='telecom_report.csv' table='[telecom_report#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+                  <column datatype='real' name='operator_id' ordinal='0' />
+                  <column datatype='integer' name='calls_count' ordinal='1' />
+                  <column datatype='real' name='missed_call_%' ordinal='2' />
+                  <column datatype='real' name='incoming_calls' ordinal='3' />
+                  <column datatype='real' name='outgoing_calls' ordinal='4' />
+                  <column datatype='real' name='avg_waiting_time' ordinal='5' />
+                  <column datatype='string' name='status' ordinal='6' />
+                  <column datatype='string' name='tariff_plan' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.1ky9z0a016w493141yzl60a1p63i'>
+      <datasources>
+        <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+        <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+        <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+        <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+        <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]'>
+        <groupfilter function='level-members' level='[none:status:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+        <target field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' />
+      </filter>
+      <filter class='categorical' column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]'>
+        <groupfilter function='level-members' level='[none:tariff_plan:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+        <target field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <actions brushing-enabled='false'>
+    <action caption='Destacar 1 (gerado)' name='[Action1_0485E86D63F74CD1B47C8C5A541D33D7]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Dashboard Operacional' type='sheet' />
+      <command command='tsc:brush'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Dashboard Operacional' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Conflito Proatividade vs Qualidade'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'> Conflitos de Proatividade vs Qualidade</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='Avg Waiting Time' datatype='real' default-format='n0.00;-0.00' name='[avg_waiting_time]' role='measure' type='quantitative' />
+            <column caption='Incoming Calls' datatype='real' name='[incoming_calls]' role='measure' type='quantitative' />
+            <column caption='Missed Call %' datatype='real' name='[missed_call_%]' role='measure' type='quantitative' />
+            <column-instance column='[avg_waiting_time]' derivation='None' name='[none:avg_waiting_time:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[incoming_calls]' derivation='None' name='[none:incoming_calls:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[missed_call_%]' derivation='None' name='[none:missed_call_%:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column caption='Outgoing Calls' datatype='real' name='[outgoing_calls]' role='measure' type='quantitative' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column-instance column='[outgoing_calls]' derivation='Sum' name='[sum:outgoing_calls:qk]' pivot='key' type='quantitative' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-color' scope='cols' value='#555555' />
+            <format attr='tick-color' scope='cols' value='#555555' />
+            <format attr='stroke-size' scope='cols' value='2' />
+            <format attr='stroke-color' scope='rows' value='#666666' />
+            <format attr='stroke-size' scope='rows' value='3' />
+            <format attr='tick-color' scope='rows' value='#666666' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='color' data-class='total' value='#d4d4d4' />
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='band-color' scope='cols' value='#00000000' />
+            <format attr='background-color' scope='rows' value='#00000000' />
+            <format attr='background-color' data-class='total' scope='rows' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+            <format attr='background-color' scope='cols' value='#00000000' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]' num-steps='5' palette='orange_blue_diverging_10_0' reverse='true' symmetric='false' type='interpolated' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='band-color' scope='cols' value='#00000000' />
+            <format attr='background-color' data-class='subtotal' scope='rows' value='#000000' />
+            <format attr='background-color' data-class='total' scope='rows' value='#000000' />
+            <format attr='band-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='band-size' scope='rows' value='5' />
+            <format attr='band-size' scope='cols' value='5' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-color' scope='cols' value='#666666' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#000000' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='cols' value='1' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-color' scope='cols' value='#000000' />
+            <format attr='stroke-color' scope='rows' value='#0000004b' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='1' />
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-color' scope='cols' value='#89898934' />
+            <format attr='stroke-color' scope='rows' value='#66666641' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-color' scope='cols' value='#666666' />
+            <format attr='line-visibility' scope='cols' value='on' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-size' scope='rows' value='1' />
+            <format attr='stroke-color' scope='rows' value='#666666' />
+            <format attr='stroke-size' scope='cols' value='1' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]' value='Distribuição de Cores'>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontname='Microsoft JhengHei'>Distribuição de Cores</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' value='Planos Tarifários'>
+              <formatted-text>
+                <run bold='true' fontalignment='1'>Planos Tarifários</run>
+              </formatted-text>
+            </format>
+            <format attr='title' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' value='Status'>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontsize='12'>Status</run>
+              </formatted-text>
+            </format>
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='font-size' value='9' />
+            <format attr='background-color' value='#00000000' />
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+          <style-rule element='quick-filter-title'>
+            <_.fcp.IndividualControlFormatting.true...format attr='font-family' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' value='Microsoft JhengHei' />
+            <_.fcp.IndividualControlFormatting.true...format attr='font-size' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' value='14' />
+            <_.fcp.IndividualControlFormatting.true...format attr='color' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' value='#000000' />
+            <format attr='text-align' value='left' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='font-size' value='9' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]' />
+              <size column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:missed_call_%:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='2.7734806537628174' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ky9z0a016w493141yzl60a1p63i].[sum:outgoing_calls:qk]</rows>
+        <cols>[federated.1ky9z0a016w493141yzl60a1p63i].[none:incoming_calls:qk]</cols>
+      </table>
+      <simple-id uuid='{B5DBD1D0-A2DB-4454-BFEF-2BC8AEC1E06C}' />
+    </worksheet>
+    <worksheet name='Contagem de Operadores Ineficientes'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='Operadores Ineficientes' datatype='integer' name='[Calculation_1619638224687109]' role='measure' type='ordinal'>
+              <calculation class='tableau' formula='COUNTD(IF [status] != &quot;Eficiente&quot; THEN [operator_id] END)' />
+            </column>
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column caption='Operator Id' datatype='integer' datatype-customized='true' name='[operator_id]' role='dimension' type='ordinal' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1619638224687109]' derivation='User' name='[usr:Calculation_1619638224687109:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='130' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638224687109:ok]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9B4F8B21-3FF3-490A-B99D-89D09F1CECA6}' />
+    </worksheet>
+    <worksheet name='Dashboard de Apoio - Distribuição de Status'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Microsoft JhengHei' fontsize='14'>Distribuição de Status</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='Contagem' datatype='integer' name='[Calculation_1619638279360522]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='COUNT([status])' />
+            </column>
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1619638279360522]' derivation='User' name='[usr:Calculation_1619638279360522:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='stroke-color' scope='rows' value='#666666' />
+            <format attr='stroke-size' scope='rows' value='3' />
+            <format attr='tick-color' scope='rows' value='#666666' />
+            <format attr='tick-color' scope='cols' value='#666666' />
+            <format attr='stroke-size' scope='cols' value='3' />
+            <format attr='stroke-color' scope='cols' value='#666666' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' value='181' />
+            <format attr='color' value='#333333' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='color' data-class='subtotal' value='#333333' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='color' value='#333333' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-color' scope='rows' value='#6666663e' />
+            <format attr='line-pattern-only' scope='cols' value='solid' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='color' value='#333333' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <text column='[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638279360522:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638279360522:qk]</rows>
+        <cols>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</cols>
+      </table>
+      <simple-id uuid='{AEDB4164-69B7-4410-9308-87857F639CC0}' />
+    </worksheet>
+    <worksheet name='Dashboards de Apoio - Hipótese 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Microsoft JhengHei' fontsize='14'>Comparativo de Plano - Tempo Médio de Espera</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='Avg Waiting Time' datatype='real' default-format='n0.00;-0.00' name='[avg_waiting_time]' role='measure' type='quantitative' />
+            <column-instance column='[avg_waiting_time]' derivation='Median' name='[med:avg_waiting_time:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='height' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' value='55' />
+            <format attr='title' class='0' field='[federated.1ky9z0a016w493141yzl60a1p63i].[med:avg_waiting_time:qk]' scope='rows' value='Tempo de Espera (Mediana)' />
+            <format attr='stroke-size' value='3' />
+            <format attr='stroke-color' value='#666666' />
+            <format attr='tick-color' scope='rows' value='#666666' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' value='152' />
+            <format attr='color' value='#000000' />
+            <format attr='color' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' value='#000000' />
+            <format attr='color' data-class='subtotal' value='#333333' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height-header' value='29' />
+            <format attr='color' data-class='subtotal' scope='cols' value='#000000' />
+            <format attr='band-color' scope='cols' value='#e6e6e6' />
+            <format attr='background-color' scope='cols' value='#e6e6e6' />
+            <format attr='background-color' scope='rows' value='#e6e6e6' />
+            <format attr='band-color' scope='rows' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='field-labels-decoration'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='field-labels-spanner'>
+            <format attr='background-color' scope='cols' value='#00000000' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' value='#333333' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' data-class='total' scope='cols' value='#e6e6e6' />
+            <format attr='band-color' scope='cols' value='#e6e6e6' />
+            <format attr='background-color' data-class='subtotal' scope='cols' value='#e6e6e6' />
+            <format attr='background-color' data-class='subtotal' scope='rows' value='#e6e6e6' />
+            <format attr='band-color' scope='rows' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='band-size' scope='rows' value='5' />
+            <format attr='band-size' scope='cols' value='5' />
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='color' value='#333333' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-color' scope='rows' value='#666666' />
+            <format attr='stroke-size' scope='rows' value='2' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='line-pattern-only' value='solid' />
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+            <format attr='stroke-size' scope='rows' value='1' />
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#c0c0c044' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='line-visibility' scope='rows' value='on' />
+            <format attr='line-pattern-only' scope='rows' value='solid' />
+            <format attr='stroke-color' scope='rows' value='#898989' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='color' value='#333333' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='color' value='#333333' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1ky9z0a016w493141yzl60a1p63i].[med:avg_waiting_time:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ky9z0a016w493141yzl60a1p63i].[med:avg_waiting_time:qk]</rows>
+        <cols>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</cols>
+      </table>
+      <simple-id uuid='{F2370A57-360C-41A5-9A8B-AF4635243BF3}' />
+    </worksheet>
+    <worksheet name='Dashboards de Apoio - Hipótese 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='Grupo de Proatividade' datatype='string' name='[Calculation_1619638259044360]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [outgoing_calls] &gt; { FIXED : MEDIAN([outgoing_calls]) } &#13;&#10;THEN &quot;Alta Proatividade&quot; &#13;&#10;ELSE &quot;Baixa Proatividade&quot; &#13;&#10;END' />
+            </column>
+            <column-instance column='[missed_call_%]' derivation='Median' name='[med:missed_call_%:qk]' pivot='key' type='quantitative' />
+            <column caption='Missed Call %' datatype='real' name='[missed_call_%]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1619638259044360]' derivation='None' name='[none:Calculation_1619638259044360:nk]' pivot='key' type='nominal' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column caption='Outgoing Calls' datatype='real' name='[outgoing_calls]' role='measure' type='quantitative' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1ky9z0a016w493141yzl60a1p63i].[med:missed_call_%:qk]' scope='rows' value='Missed Call %' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638259044360:nk]' value='239' />
+            <format attr='color' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638259044360:nk]' value='#000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height-header' value='48' />
+          </style-rule>
+          <style-rule element='field-labels'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='field-labels-decoration'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638259044360:nk]' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638259044360:nk]' />
+              <lod column='[federated.1ky9z0a016w493141yzl60a1p63i].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='478' />
+                <format attr='maxwidth' value='478' />
+                <format attr='minheight' value='600' />
+                <format attr='maxheight' value='600' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ky9z0a016w493141yzl60a1p63i].[med:missed_call_%:qk]</rows>
+        <cols>[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638259044360:nk]</cols>
+      </table>
+      <simple-id uuid='{C3CB66F9-0558-44AE-8165-9010FD63A004}' />
+    </worksheet>
+    <worksheet name='Operadores ativos'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Microsoft JhengHei' fontsize='14'>Operadores Ativos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column-instance column='[__tableau_internal_object_id__].[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C:qk]' pivot='key' type='quantitative' />
+            <column caption='telecom_report.csv' datatype='table' name='[__tableau_internal_object_id__].[telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C]' role='measure' type='quantitative' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='182' />
+            <format attr='height' value='21' />
+            <format attr='text-align' value='center' />
+            <format attr='color' value='#4e79a7' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='text-decoration' value='none' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='14' />
+            <format attr='color' value='#4e79a7' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1ky9z0a016w493141yzl60a1p63i].[__tableau_internal_object_id__].[cnt:telecom_report.csv_704031AF32A0496AA9453886A6C8FA2C:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{E36AACD3-6BB1-4870-AE4A-16FA83F4C1DF}' />
+    </worksheet>
+    <worksheet name='Ranking de Ação'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontname='Microsoft JhengHei' fontsize='14'>Ranking de Ação - Fila de Treinamento</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='Taxa de Perda (%)' datatype='real' name='[Calculation_1619638251700231]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[missed_call_%] / 100' />
+            </column>
+            <column caption='Avg Waiting Time' datatype='real' default-format='n0.00;-0.00' name='[avg_waiting_time]' role='measure' type='quantitative' />
+            <column caption='Missed Call %' datatype='real' name='[missed_call_%]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1619638251700231]' derivation='None' name='[none:Calculation_1619638251700231:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[avg_waiting_time]' derivation='None' name='[none:avg_waiting_time:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[operator_id]' derivation='None' name='[none:operator_id:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column caption='Operator Id' datatype='integer' datatype-customized='true' name='[operator_id]' role='dimension' type='ordinal' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638251700231:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='background-color' data-class='subtotal' value='#e6e6e6' />
+            <format attr='band-color' scope='rows' value='#e6e6e6' />
+            <format attr='band-color' scope='cols' value='#e6e6e6' />
+            <format attr='background-color' scope='rows' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='background-color' data-class='subtotal' value='#e6e6e6' />
+            <format attr='background-color' data-class='total' value='#e6e6e6' />
+            <format attr='band-color' scope='rows' value='#e6e6e6' />
+            <format attr='band-color' scope='cols' value='#e6e6e6' />
+            <format attr='background-color' data-class='subtotal' scope='rows' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+            <format attr='band-size' scope='cols' value='1' />
+            <format attr='band-size' scope='rows' value='1' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <_.fcp.VizExtensions.false...mark class='Automatic' />
+            <_.fcp.VizExtensions.true...mark class='VizExtension' />
+            <_.fcp.VizExtensions.true...add-in add-in-id='com.tableau.extension.table' extension-url='https://tableau-extensions.tableauusercontent.com/table/table.html' extension-version='1.0.0' instance-id='F2D32FCF49934E56BF24B7443E77604A'>
+              <instance-settings>
+                <setting key='column-setting-EncodingId:{09EAB1A2-64B3-45B6-A63C-9EF61B61131D}-Encoding:detail' value='{&quot;field-id&quot;:&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638251700231:qk]&quot;,&quot;encoding-type&quot;:&quot;detail&quot;,&quot;column-index&quot;:&quot;4&quot;,&quot;column-width&quot;:&quot;165.859375&quot;,&quot;general-formatting&quot;:&quot;{\n  \&quot;alignment\&quot;: {\n    \&quot;horizontal\&quot;: \&quot;center\&quot;\n  },\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;,&quot;header-formatting&quot;:&quot;{\n  \&quot;font\&quot;: {\n    \&quot;color\&quot;: \&quot;#000000\&quot;,\n    \&quot;isBold\&quot;: true,\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;}' />
+                <setting key='column-setting-EncodingId:{38A670E0-E284-4A4F-9E0E-AD17D6B78ED1}-Encoding:detail' value='{&quot;field-id&quot;:&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]&quot;,&quot;encoding-type&quot;:&quot;detail&quot;,&quot;column-index&quot;:&quot;2&quot;,&quot;column-width&quot;:&quot;230&quot;,&quot;general-formatting&quot;:&quot;{\n  \&quot;alignment\&quot;: {\n    \&quot;horizontal\&quot;: \&quot;center\&quot;\n  },\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;,&quot;header-formatting&quot;:&quot;{\n  \&quot;font\&quot;: {\n    \&quot;isBold\&quot;: true,\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;}' />
+                <setting key='column-setting-EncodingId:{3A573D23-0347-4182-9169-CDFA13B699AE}-Encoding:detail' value='{&quot;field-id&quot;:&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[none:operator_id:ok]&quot;,&quot;encoding-type&quot;:&quot;detail&quot;,&quot;column-index&quot;:&quot;0&quot;,&quot;column-width&quot;:&quot;136.390625&quot;,&quot;general-formatting&quot;:&quot;{\n  \&quot;alignment\&quot;: {\n    \&quot;horizontal\&quot;: \&quot;center\&quot;\n  },\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;size\&quot;: \&quot;10pt\&quot;,\n    \&quot;isBold\&quot;: true\n  }\n}&quot;,&quot;column-header&quot;:&quot;Operator ID&quot;,&quot;header-formatting&quot;:&quot;{\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;isBold\&quot;: true,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;}' />
+                <setting key='column-setting-EncodingId:{5E76934C-5E9E-439A-BDC3-3D8CCB25AF1A}-Encoding:detail' value='{&quot;field-id&quot;:&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]&quot;,&quot;encoding-type&quot;:&quot;detail&quot;,&quot;column-index&quot;:&quot;3&quot;,&quot;column-width&quot;:&quot;156.21875&quot;,&quot;header-formatting&quot;:&quot;{\n  \&quot;alignment\&quot;: {\n    \&quot;horizontal\&quot;: \&quot;center\&quot;\n  },\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;isBold\&quot;: true,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;,&quot;general-formatting&quot;:&quot;{\n  \&quot;alignment\&quot;: {\n    \&quot;horizontal\&quot;: \&quot;center\&quot;\n  },\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;,&quot;column-header&quot;:&quot;TME&quot;}' />
+                <setting key='column-setting-EncodingId:{83DDC971-FB3E-47BA-AC1D-B7AE965B2BEB}-Encoding:detail' value='{&quot;field-id&quot;:&quot;[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]&quot;,&quot;encoding-type&quot;:&quot;detail&quot;,&quot;column-index&quot;:&quot;1&quot;,&quot;column-width&quot;:&quot;143.5&quot;,&quot;general-formatting&quot;:&quot;{\n  \&quot;alignment\&quot;: {\n    \&quot;horizontal\&quot;: \&quot;center\&quot;\n  },\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;,&quot;column-header&quot;:&quot;Tariff Plan&quot;,&quot;header-formatting&quot;:&quot;{\n  \&quot;font\&quot;: {\n    \&quot;family\&quot;: \&quot;Arial\&quot;,\n    \&quot;isBold\&quot;: true,\n    \&quot;size\&quot;: \&quot;10pt\&quot;\n  }\n}&quot;}' />
+                <setting key='dialog-status' value='none-open' />
+                <setting key='setting-key-version' value='V2' />
+                <setting key='table-settings' value='{&quot;showToolbar&quot;:false,&quot;showFilters&quot;:true,&quot;includeNullsForRangeFilters&quot;:false,&quot;columnFilterType&quot;:&quot;contains&quot;,&quot;showSearch&quot;:true,&quot;showTooltips&quot;:false,&quot;showExcelDownload&quot;:false,&quot;allowColumnReorder&quot;:true,&quot;showColumnReorderControls&quot;:false,&quot;showShowFields&quot;:true,&quot;stringNullText&quot;:&quot;Null&quot;,&quot;numberNullText&quot;:&quot;Null&quot;,&quot;dateNullText&quot;:&quot;Null&quot;,&quot;showTotals&quot;:false,&quot;useTableFontForTotals&quot;:true,&quot;totalsRowLocation&quot;:&quot;top&quot;,&quot;totalsFormatting&quot;:{&quot;font&quot;:{&quot;isBold&quot;:true,&quot;color&quot;:&quot;#333333&quot;}}}' />
+              </instance-settings>
+              <type-settings>
+                <worksheet />
+              </type-settings>
+            </_.fcp.VizExtensions.true...add-in>
+            <encodings>
+              <lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{3A573D23-0347-4182-9169-CDFA13B699AE}' column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:operator_id:ok]' />
+              <lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{83DDC971-FB3E-47BA-AC1D-B7AE965B2BEB}' column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' />
+              <lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{38A670E0-E284-4A4F-9E0E-AD17D6B78ED1}' column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' />
+              <lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{5E76934C-5E9E-439A-BDC3-3D8CCB25AF1A}' column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]' />
+              <lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{09EAB1A2-64B3-45B6-A63C-9EF61B61131D}' column='[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638251700231:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+                <format attr='has-stroke' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{72555AA4-78C0-4F45-AAC9-9C527BB3AD39}' />
+    </worksheet>
+    <worksheet name='TME Global'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontname='Microsoft JhengHei'>Tempo Médio de Espera</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='TME ' datatype='real' name='[Calculation_1619638223093763]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='avg([avg_waiting_time])' />
+            </column>
+            <column caption='Avg Waiting Time' datatype='real' default-format='n0.00;-0.00' name='[avg_waiting_time]' role='measure' type='quantitative' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1619638223093763]' derivation='User' name='[usr:Calculation_1619638223093763:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='233' />
+            <format attr='text-align' value='center' />
+            <format attr='color' value='#4e79a7' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='14' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+            <format attr='text-format' field='[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638223093763:qk]' value='' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638223093763:qk]' value='*12.05%' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638223093763:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{982BEC91-992C-41E2-B0E3-3DBC402E8805}' />
+    </worksheet>
+    <worksheet name='Taxa de Perda Global'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Microsoft JhengHei' fontsize='14'>Taxa de Perda Global</run>
+            <run fontalignment='1'>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+            <column caption='AVG_missed_calls' datatype='real' name='[Calculation_1619638217023489]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='AVG([missed_call_%] / 100)' />
+            </column>
+            <column caption='Missed Call %' datatype='real' name='[missed_call_%]' role='measure' type='quantitative' />
+            <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+            <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+            <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+            <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1619638217023489]' derivation='User' name='[usr:Calculation_1619638217023489:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</column>
+            <column>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='190' />
+            <format attr='text-format' field='[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638217023489:qk]' value='p0.00%' />
+            <format attr='text-align' value='center' />
+            <format attr='font-size' value='14' />
+            <format attr='color' value='#4e79a7' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#e6e6e6' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#75a1c7' />
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='12' />
+            <format attr='font-family' value='Microsoft JhengHei' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638217023489:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{806BB9EF-ECE1-4731-AA59-DC7BFCC23D94}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard Operacional'>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#e6e6e6' />
+        </style-rule>
+      </style>
+      <size maxheight='1080' maxwidth='1920' minheight='1080' minwidth='1920' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='telecom_report' name='federated.1ky9z0a016w493141yzl60a1p63i' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1ky9z0a016w493141yzl60a1p63i'>
+        <column-instance column='[status]' derivation='None' name='[none:status:nk]' pivot='key' type='nominal' />
+        <column-instance column='[tariff_plan]' derivation='None' name='[none:tariff_plan:nk]' pivot='key' type='nominal' />
+        <column aggregation='CountD' caption='Status' datatype='string' name='[status]' role='dimension' type='nominal' />
+        <column caption='Tariff Plan' datatype='string' name='[tariff_plan]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone forceUpdate='true' h='5093' id='3' type-v2='text' w='30104' x='36875' y='1019'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Microsoft JhengHei' fontsize='16'>Dashboard de Performance e Ineficiência Operacional</run>
+          </formatted-text>
+        </zone>
+        <zone h='7407' id='8' name='Operadores ativos' w='12760' x='27292' y='5833' />
+        <zone h='6852' id='9' name='TME Global' w='17188' x='44479' y='5833' />
+        <zone h='6296' id='10' name='Taxa de Perda Global' w='16146' x='64271' y='5741' />
+        <zone h='40764' id='11' name='Conflito Proatividade vs Qualidade' w='44761' x='2257' y='15844' />
+        <zone h='4259' id='12' mode='checkdropdown' name='Conflito Proatividade vs Qualidade' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' show-filter-state='false' show-search='false' type-v2='filter' w='6875' x='82292' y='926' />
+        <zone h='10093' id='13' name='Conflito Proatividade vs Qualidade' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' show-exclude='false' show-filter-state='false' show-search='false' type-v2='filter' w='8385' x='90573' y='926' />
+        <zone h='6051' id='15' name='Conflito Proatividade vs Qualidade' pane-specification-id='4' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]' type-v2='color' w='5975' x='40973' y='16322' />
+        <zone h='40648' id='16' name='Ranking de Ação' w='44688' x='51510' y='55648' />
+        <zone h='41296' id='17' name='Dashboards de Apoio - Hipótese 2' w='43021' x='3385' y='57593' />
+        <zone h='39722' id='18' name='Dashboard de Apoio - Distribuição de Status' w='42604' x='51719' y='14907' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1650' minheight='1650' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='36' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98518' id='35' param='vert' type-v2='layout-flow' w='99166' x='417' y='741'>
+                <zone forceUpdate='true' h='5093' id='3' type-v2='text' w='30104' x='36875' y='1019'>
+                  <formatted-text>
+                    <run bold='true' fontalignment='1' fontcolor='#000000' fontname='Microsoft JhengHei' fontsize='16'>Dashboard de Performance e Ineficiência Operacional</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='68' h='6296' id='10' is-fixed='true' name='Taxa de Perda Global' w='16146' x='64271' y='5741'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='80' h='7407' id='8' is-fixed='true' name='Operadores ativos' w='12760' x='27292' y='5833'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='74' h='6852' id='9' is-fixed='true' name='TME Global' w='17188' x='44479' y='5833'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39722' id='18' is-fixed='true' name='Dashboard de Apoio - Distribuição de Status' w='42604' x='51719' y='14907'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4259' id='12' mode='checkdropdown' name='Conflito Proatividade vs Qualidade' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' show-filter-state='false' show-search='false' type-v2='filter' w='6875' x='82292' y='926'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='10093' id='13' mode='checkdropdown' name='Conflito Proatividade vs Qualidade' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' show-exclude='false' show-filter-state='false' show-search='false' type-v2='filter' w='8385' x='90573' y='926'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40764' id='11' is-fixed='true' name='Conflito Proatividade vs Qualidade' w='44761' x='2257' y='15844'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6051' id='15' name='Conflito Proatividade vs Qualidade' pane-specification-id='4' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]' type-v2='color' w='5975' x='40973' y='16322'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='40648' id='16' is-fixed='true' name='Ranking de Ação' w='44688' x='51510' y='55648'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='41296' id='17' is-fixed='true' name='Dashboards de Apoio - Hipótese 2' w='43021' x='3385' y='57593'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{026E189A-4BB2-42FE-A8C8-11761E3ADD86}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Taxa de Perda Global'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[:Measure Names]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BA90A77B-DD99-4CC4-A811-0C9EA735F594}' />
+    </window>
+    <window class='worksheet' name='TME Global'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[:Measure Names]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{0E5A9C0A-B98F-4DC4-B75F-48272A4FEC70}' />
+    </window>
+    <window class='worksheet' name='Operadores ativos'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[:Measure Names]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{698CD78C-6113-4263-BFAD-4C3BEF44F41B}' />
+    </window>
+    <window class='worksheet' name='Contagem de Operadores Ineficientes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638216749056:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638224687109:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638224687109:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{5A22B40F-67DD-422E-8AD4-4F24EC31B720}' />
+    </window>
+    <window class='worksheet' name='Conflito Proatividade vs Qualidade'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='170'>
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' type='filter' />
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' type='filter' />
+            <card pane-specification-id='4' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:missed_call_%:qk]' type='size' />
+            <card pane-specification-id='4' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638216749056:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:avg_waiting_time:qk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:incoming_calls:qk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[sum:outgoing_calls:qk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[usr:Calculation_1619638224687109:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{A37CA613-B8A5-4D7C-9CED-705653FAD7C5}' />
+    </window>
+    <window class='worksheet' name='Ranking de Ação'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='170'>
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' type='filter' />
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638216749056:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:operator_id:ok]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{94711135-8A2F-4F42-B312-BA495EAA80A8}' />
+    </window>
+    <window class='worksheet' name='Dashboards de Apoio - Hipótese 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='170'>
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' type='filter' />
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B956F2E8-939D-4B8F-8C87-60ED468AED5F}' />
+    </window>
+    <window class='worksheet' name='Dashboards de Apoio - Hipótese 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='170'>
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]' type='filter' />
+            <card param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638259044360:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[:Measure Names]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:Calculation_1619638259044360:nk]</field>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:operator_id:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{02D4CC8B-98F8-4CE8-879E-C55BCA0C173B}' />
+    </window>
+    <window class='worksheet' name='Dashboard de Apoio - Distribuição de Status'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1ky9z0a016w493141yzl60a1p63i].[none:status:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{3A22561F-F1AE-44F9-A1F7-8E40D115C39A}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard Operacional' tab-color='#4f779a'>
+      <viewpoints>
+        <viewpoint name='Conflito Proatividade vs Qualidade'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Dashboard de Apoio - Distribuição de Status'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Dashboards de Apoio - Hipótese 2'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.1ky9z0a016w493141yzl60a1p63i].[none:tariff_plan:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Operadores ativos'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Ranking de Ação' />
+        <viewpoint name='TME Global'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='Taxa de Perda Global'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{58D20560-F0C9-421C-AE9E-B8C80B3E6ADE}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Conflito Proatividade vs Qualidade' width='192'>
+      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
+      AJBo/waJpiaHjrjGdAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='24' name='Contagem de Operadores Ineficientes' width='134'>
+      iVBORw0KGgoAAAANSUhEUgAAAIYAAAAYCAYAAAA/FYWiAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACN0lEQVRoge3aQUiTYRzH8a8hizIGsewQiYTQKbwMdpgkQcQgsoPCQIWhgcPqUrgVZmgu
+      pChitEFqIKgwhocdCpRECg2qSyHlpURfmuBALG1Ta3Ojt4OrjbcHugTm+n9O7/s8/OCB98f7
+      PLy8Rbqu6whhsGu7FyD+TVIMoSTFEEpSDKEkxRBKUgyhJMUQSlIMoSTFEEpSDKEkxRBKUgyh
+      VLzdCxB/UUZjNBgmZmulpcqSHVthOjLE2NxXwILNdY5TZSZjEG00SDhmo7WlCgvyxiggGbRh
+      PzOpNSbn1rNjG7y85WX8UCPejg6uXnaQDJ6nf9aQ1Ibxz6RYm5zjZ1KKUSAyWohAvAmPfXfe
+      6BvG31dTf/wgJqB47xFqzhzm+atofpBQIE6Tx05+UopREKKMBGI43VbD2cCK49g0T2c3t24z
+      KzybinP6RHkuORIg5nRjNRwq5IxRAKIhPwvOHhpLjDMl2Ns8fLlRz9nFUvYkPmPzDtBW/iuI
+      f8FJz+9BKcaOtxShT6ulXfFwYYlHXQ/4fiHM4zITkOBdv4+7dOO1rxPp06htb0SVLJJf+3a2
+      18E6fBPp3EByleW0mdLKZnqvpLj2sIyh7urc/MYYbXf2ca/mLXW+CXLJJKvLacyllTT33gdd
+      FJapTr1h8OPW9foT3esa0OfTuenUi5u6q++DKqh3Ngzq2aQuW0khK3Fw/aKfS24PFRX74dsi
+      88mTdN0++seobCX/hU0SnxJsmswcMBs/bqlJMYTSDzGbuQmKIxPdAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard Operacional' width='192'>
+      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
+      8v8BsGQzyk9w900AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Dashboard de Apoio - Distribuição de Status' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Dashboards de Apoio - Hipótese 2' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Dashboards de Apoio - Hipótese 3' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='25' name='Operadores ativos' width='186'>
+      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
+    </thumbnail>
+    <thumbnail height='64' name='Ranking de Ação' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAABACAYAAABMbHjfAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAHpUlEQVR4nO3cf1DT9x3H8afGwBeSaEQ4UxVaarpGqZ2M3lit9dzGPNfztp3uh+e81ZZO
+      9+Ocdae9ru1uU7fTXZX6q/bsyqZr63W9rSvOgdRNV6mu131rkBuYWgxoMUSjSVgICaTB/QHh
+      h8KkbfBL/b4fd9zB5/vJmw93n9f3my9834y6cuXKFYTQqdFaL0AILUkAhK5JAISuSQCErkkA
+      hK5JAISuSQCErkkAxIimquqw1pcACF2TAAhdkwAIXZMACF2TAAhdkwAIXZMACF2TAAhdkwAI
+      XZMACF2TAAhdkwAIXZMACF2TAAhdkwAIXZMACF2TAAhdkwAIXZMACF0bdb3/DTrcPZlCaOm6
+      ARBCS6qq0nKLZdjqy1sgoWsSAKFrEgChaxIAoWsSAI20v3+IIw3xa8b9zv0ca0rGd6imtLQ6
+      GYU+9dpaw5Tve5VNP3mMkrU/50ztqZ5jEgCNpFo+5N1j79E/Ai3UvOnDdItGi7oJBS9dZtOq
+      x7BmZrJmy68pfnw1f/rtXk45TwISAO3Y8snznuC9vglocVJtKWCGITEQI+CuQa1xE4j1mRcL
+      E44BxImGgt2fJw4FCQaDBPsOAsSjNLtUVFcz0WsvPDetNJOJJ3duYda8LzHGaGTchAy+UDSX
+      i+ebAQmAhmzk53mpfr93pMVZjaVgBl37P0z1nq2UeczkZISo3LadKn/3xNpXeKU2TPWeX7L5
+      D2W825yY/yu2HjhBfX09tUf/jTtROO6h4tnneafdRk7KKfZu/CMunYQgNU0hNU3p+bqtNcyx
+      g4eYknsrAGO0WpgAW34ensMucDiAKHV1FgpWdJ/+XWVUZRezcnYGAIsfvsSOgy7uX+IA4Hzl
+      a2Quepyn7CYA4nV/4e+ZD/PTBZO6AzQGV2lXqZaq17lc9GOWTjcAU3hk4UvsrmrBMXfcjfxx
+      Ndd4up4dT67n2z8sZmreNEACoC1bPnmew7hw4Ig6caYWkNj/3oYmOmNuVDVxHg8QaYzjw0EW
+      MO6+hXy9e/MD+M624fhcYvP313DmIp0GJz1PtQQjeJrOATOG72cbQa50dnLg5VdR33yLtSUb
+      sWVPBsB/0ScB0JaN/Dw/xxvgNq+T1IIVPRvYYEgnc7Ide05irh37nQqJhwLMZtNVtQwYBnlD
+      azCMZ5Ldjj2tt9aae69+/c3ryP5yms408NSuEowpKT3jR/9WKfcAWrPlT8XjPMXJGgN3OXrP
+      31mObHz1ASxWK9buD+Po+IBneABrRju1tf7egXi85zdMd0xTON1o7KljtVowoo+bgIDvMscq
+      /8GSlSv6bX6Abzy0VK4AmrPlM9W9mdcs32Kd0mc8p4gFzt1sKLGQOyGFjuAF2vIWs6po4DO3
+      UriQwu27ePp8AXeNPcsZXwf+0XO6jt2ziPw9T7PxRC6TzNB64QIT5q9g8d3KgLVuJs3nPqDm
+      7Xf4wfyF/ca/uXwZi76/TJ4GHQli4SBRgwWLMsD5PR4lFIqjWE0Yh1grjAmraYDZsTDBqAGL
+      RRn0SjLSDPfToHIFGAGMJuvgm9ugYLF+tFqDTjeasA4lRToi9wBC1yQAQtckAELX5B5AjHiP
+      rv3zsNWWK4DQNQmA0DUJgNA1CYDQNQmARoa/JfLj8FKxvpREI6W3opQKr1ZrSY7Ro0Yx8zNT
+      eGLZPDb+6Gs8sWwe9uys3uMark3XpCXyxrBa0pmea+OFsuP8bNd+Xj6o8ujiL+K4dSImJUUC
+      oJlkt0TGo4SjceLRy7hranB3vyAWbsKlumi+qg8yFnBTo/bO+38SNZquarPs+l4qNe4A16+i
+      Df9/w+yrVLkYaAXgrNdPnbuZHFsG4WiHBEA7SW6J9B3huQ1beO7ASfwdIapLN7Buy072HT1L
+      Kx7Kt/a2QYar97C1zIM5J4NQ5Ta2V/kZWIB//X4bLx49SyuXeWvns/yze2rcU8Ezm8tpTDGT
+      0ljGbza/gedT8IR1zsTxOG6byH/cHkD+EKapZLZE4oXxs79H8VdtANwzxkWAYh6c2XV4iq8U
+      pw8cNhdlVdkUr5xNRldhLu04iOv+JTiuWeFYPv/gchZMoqdm6TmYm9FC1eseitYUM1MBHA5W
+      p+3iJXUOKwpH3iPW48xprPrOXO67+3acpz/gF8+XEwi1ARIAbSWxJXLIvA00dcZwq2pP03wg
+      0kjcB46sqycP1mXWwJnO6Xy3z1435eYSOtwIhdfGSGstrRHWl1ZgNacx67O3s275A2zaewjP
+      pRYJgLaS2RI5RAYD6ZmTsfcWxm6/E+UjPXJvwPBhO+1A3/O9oqR+vDXdIMHWCOXHaolEY8y/
+      dxq/++vbcg+gtWS1RA5ZloNsXz0BS29dq3E08Y9U+A6mpdVRF+4d8dfWY3XkDP4SjZjTU1FS
+      +zdBTBhnoj0Wx6SkyBVAc0lqiRy6HIoWONm9oQRL7gRSOoJcaMtj8aoihl5ZoXDpLF7cXsK5
+      wjlk+Y5wPPIVVn955PWZZU8cz7pHHsDrDxGOtDN+bDrhSDvrXqjAnJ4qLZEjQTJbIocuTjQU
+      Iq5YGah7cmhihINhYsZBWjCTQFVVHip54xPXMaelYkpLIRzpoDXS3jMuV4ARIJktkUNnQPnE
+      hY2YrMOyuKRrjbT32/gJ/wO3WRgsK46AqAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='30' name='TME Global' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='30' name='Taxa de Perda Global' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+  <_.fcp.VizExtensions.true...referenced-extensions>
+    <_.fcp.VizExtensions.true...referenced-extension>
+      <manifest manifest-version='0.1'>
+        <worksheet-extension extension-version='1.0.0' id='com.tableau.extension.table'>
+          <default-locale>en_US</default-locale>
+          <name resource-id='name' />
+          <description>A rich table experience that allows you to build data tables directly in Tableau. Includes conditional formatting, search, and Viz in Cell functionality.</description>
+          <author email='github@tableau.com' name='Tableau' organization='Tableau' website='https://www.tableau.com/support' />
+          <min-api-version>1.12</min-api-version>
+          <source-location>
+            <url>https://tableau-extensions.tableauusercontent.com/table/table.html</url>
+          </source-location>
+          <icon />
+          <context-menu>
+            <configure-context-menu-item />
+          </context-menu>
+        </worksheet-extension>
+        <resources>
+          <resource id='name'>
+            <text locale='en_US'>Tableau Table</text>
+          </resource>
+        </resources>
+      </manifest>
+      <referenced-views>
+        <referenced-view instances='1' viewId='Ranking de Ação' />
+      </referenced-views>
+    </_.fcp.VizExtensions.true...referenced-extension>
+  </_.fcp.VizExtensions.true...referenced-extensions>
+</workbook>
